@@ -2,9 +2,9 @@
   <img src="assets/banner.svg" alt="kestrel — Software Engineer &amp; Technical Lead, Japan. Backend systems, cloud infrastructure, and architecture." width="100%" />
 </p>
 
-I'm **kestrel**, a software engineer and technical lead based in Japan, with around **eight years of experience** spanning test automation, cloud infrastructure, and application development.
+I'm **kestrel**, a software engineer and technical lead based in Japan with around **eight years of experience**. My focus is building reliable software, making thoughtful architecture decisions, and providing clear technical direction.
 
-Today, I work on backend development, software architecture, and technical leadership with **Kotlin and React**. I'm interested in how thoughtful design and a deeper understanding of systems can help teams build reliable software.
+[**Connect on LinkedIn**](https://www.linkedin.com/in/kestrel-na-a12ba4185/)
 
 ## Engineering journey
 
@@ -12,7 +12,7 @@ Today, I work on backend development, software architecture, and technical leade
 | :--- | :--- |
 | **Test automation · Python** | Started by automating wireless module testing. |
 | **Cloud infrastructure · Go** | Worked on virtualization, VM scheduling, and resource allocation. |
-| **Applications & technical leadership · Kotlin, React** | Currently focused on backend development, software architecture, and technical leadership. |
+| **Applications & technical leadership · Kotlin, React** | Backend development and application architecture. |
 
 ## Technology stack
 
@@ -66,7 +66,7 @@ More of my problem-solving practice lives in [algorithm](https://github.com/nRoo
 
 - Database internals and the tradeoffs behind distributed storage systems.
 - AI agents and automation in everyday engineering workflows.
-- Growing toward Staff Engineer responsibilities through architecture, technical direction, and broader engineering impact.
+- Evaluating architectural tradeoffs across reliability, performance, and maintainability.
 
 ## Beyond engineering
 
